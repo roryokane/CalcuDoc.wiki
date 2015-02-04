@@ -29,4 +29,5 @@ There are a few types of users who might want to use this program. Someone who w
 *   Build the program as a standalone app. Right now, it can only be run from within an IDE. I need to fix the errors I get when I try to build it in to a standalone JAR file.
 *   Highlight errors in the right margin by making their text gray instead of black. Right now, errors look a lot like actual results, which makes it harder for the user to realize when they have typed something wrong and need to fix it.
 *   Change the three areas of the window from plain text fields to something that allow me to perfectly align row cells with each other, even when the cells have different heights, and to separate rows with whitespace. For example, a multi-line result should cause the calculation and line number row to be multi-line too, instead of causing all later results to be out of alignment. Swing doesn’t have any such component built-in, so this would probably require a lot of code wrapping a rich text editing component.
+
 CalcuDoc was written by [Rory O’Kane](http://roryokane.com/).
